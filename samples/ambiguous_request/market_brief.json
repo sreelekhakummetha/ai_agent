@@ -1,0 +1,235 @@
+{
+  "role": "Software Engineer",
+  "location": "Austin, Texas",
+  "country": "US",
+  "generated_at": "2026-12-12T15:36:54.619873+00:00",
+  "summary": "The talent market for Software Engineers in Austin, Texas shows strong recent activity with 24 postings in the last 30 days out of 25 total fetched. Elastic leads employer demand with 12 postings, while Java, Collaboration, and Problem Solving emerge as notable top skills.",
+  "demand_analysis": {
+    "total_fetched": 25,
+    "unique_postings": 25,
+    "recent_postings_7d": 17,
+    "recent_postings_30d": 24,
+    "employers_count": 8,
+    "top_employers": [
+      {
+        "company": "Elastic",
+        "count": 12
+      },
+      {
+        "company": "Charles Schwab",
+        "count": 3
+      },
+      {
+        "company": "Procore",
+        "count": 3
+      },
+      {
+        "company": "Housecall Pro",
+        "count": 2
+      },
+      {
+        "company": "dbt Labs",
+        "count": 2
+      },
+      {
+        "company": "Mozilla",
+        "count": 1
+      },
+      {
+        "company": "Oxford Knight",
+        "count": 1
+      },
+      {
+        "company": "Qualia",
+        "count": 1
+      }
+    ],
+    "employer_distribution": {
+      "Elastic": 12,
+      "Charles Schwab": 3,
+      "Procore": 3,
+      "Housecall Pro": 2,
+      "dbt Labs": 2,
+      "Mozilla": 1,
+      "Oxford Knight": 1,
+      "Qualia": 1
+    },
+    "posting_date_distribution": {
+      "2026-11-12": 1,
+      "2026-11-30": 3,
+      "2026-12-03": 2,
+      "2026-12-05": 2,
+      "2026-12-07": 13,
+      "2026-12-08": 2,
+      "2026-12-09": 2
+    }
+  },
+  "compensation_analysis": {
+    "currency": "USD",
+    "total_postings": 25,
+    "disclosed_count": 25,
+    "disclosure_rate": 100.0,
+    "annualized_sample_size": 0,
+    "observed_only_count": 0,
+    "predicted_only_count": 25,
+    "incomparable_period_count": 0,
+    "min_salary": null,
+    "max_salary": null,
+    "median_salary": null,
+    "p25_salary": null,
+    "p75_salary": null,
+    "middle_50_range": null,
+    "period_breakdown": {
+      "annual": 25
+    },
+    "sample_sufficient": false,
+    "notes": [
+      "Excluded 25 predicted/estimated salary record(s) from observed statistics.",
+      "No comparable observed annual salary disclosures available in retrieved postings."
+    ]
+  },
+  "top_technical_skills": [
+    {
+      "skill": "Java",
+      "category": "technical",
+      "count": 3,
+      "percentage": 12.0,
+      "supporting_posting_ids": [
+        "5991299887",
+        "5991300544",
+        "5996234281"
+      ]
+    },
+    {
+      "skill": "dbt",
+      "category": "technical",
+      "count": 2,
+      "percentage": 8.0,
+      "supporting_posting_ids": [
+        "5988225894",
+        "5996233668"
+      ]
+    },
+    {
+      "skill": "C++",
+      "category": "technical",
+      "count": 1,
+      "percentage": 4.0,
+      "supporting_posting_ids": [
+        "5988076392"
+      ]
+    },
+    {
+      "skill": "CI/CD",
+      "category": "technical",
+      "count": 1,
+      "percentage": 4.0,
+      "supporting_posting_ids": [
+        "5993502319"
+      ]
+    },
+    {
+      "skill": "Machine Learning",
+      "category": "technical",
+      "count": 1,
+      "percentage": 4.0,
+      "supporting_posting_ids": [
+        "5988076392"
+      ]
+    }
+  ],
+  "top_soft_skills": [
+    {
+      "skill": "Collaboration",
+      "category": "soft",
+      "count": 3,
+      "percentage": 12.0,
+      "supporting_posting_ids": [
+        "5991299887",
+        "5991300544",
+        "5996234281"
+      ]
+    },
+    {
+      "skill": "Problem Solving",
+      "category": "soft",
+      "count": 3,
+      "percentage": 12.0,
+      "supporting_posting_ids": [
+        "5991299887",
+        "5991300544",
+        "5996234281"
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "finding": "Java is the most frequently requested technical skill",
+      "confidence": "MEDIUM",
+      "supporting_count": 3,
+      "supporting_posting_ids": [
+        "5991299887",
+        "5991300544",
+        "5996234281"
+      ],
+      "explanation": "Java appears in 3 job postings representing 12.0 percent of the sample."
+    },
+    {
+      "finding": "Collaboration and Problem Solving dominate soft skill requirements",
+      "confidence": "MEDIUM",
+      "supporting_count": 3,
+      "supporting_posting_ids": [
+        "5991299887",
+        "5991300544",
+        "5996234281"
+      ],
+      "explanation": "Both soft skills are tied at 3 mentions each, representing 12.0 percent of the total sample."
+    },
+    {
+      "finding": "Elastic is the dominant hiring employer",
+      "confidence": "MEDIUM",
+      "supporting_count": 12,
+      "supporting_posting_ids": [],
+      "explanation": "Elastic accounts for 12 of the total 25 unique postings fetched for this market."
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Software Engineer",
+    "recommended_salary_band": "Not disclosed",
+    "top_skills_to_emphasize": [
+      "Java",
+      "dbt",
+      "Collaboration",
+      "Problem Solving"
+    ],
+    "rationale": "Java and dbt represent the leading technical requirements in the current Austin market sample, while Collaboration and Problem Solving are key soft skills requested by employers."
+  },
+  "hiring_outlook": {
+    "classification": "Competitive",
+    "explanation": "High posting velocity with 17 recent postings in the last 7 days indicates active demand across multiple employers.",
+    "evidence_summary": "25 unique postings across 8 employers.",
+    "caveat": "Job-posting counts are a market signal only and do not directly measure available candidate supply."
+  },
+  "run_notes": {
+    "questions_asked": [
+      "What specific engineering discipline are you hiring for (e.g., Software Engineer, Mechanical Engineer, Civil Engineer)?",
+      "Which specific city or metro area in Texas are you targeting?",
+      "What is the required seniority level for this role (e.g., Junior, Mid-level, Senior, Lead)?"
+    ],
+    "answers_received": {
+      "discipline": "Software Engineer",
+      "location": "Austin, Texas",
+      "seniority": "Mid-level"
+    },
+    "postings_fetched": 25,
+    "unique_postings": 25,
+    "search_retries": 0,
+    "assumptions": [],
+    "data_limitations": [
+      "Job-posting counts reflect active employer demand on Adzuna and do not directly measure candidate supply.",
+      "Observed salary sample size (0) is below the configured threshold (5)."
+    ],
+    "api_errors": []
+  },
+  "data_source": "Adzuna Jobs API"
+}

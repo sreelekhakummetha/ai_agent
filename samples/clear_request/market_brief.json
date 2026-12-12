@@ -1,0 +1,255 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "country": "IN",
+  "generated_at": "2026-12-12T15:37:34.449461+00:00",
+  "summary": "The talent market for Data Analysts in Bangalore shows active posting volume with 24 unique postings from 22 different employers. Salary data disclosure is limited, but observed annual figures point to a competitive baseline for qualified professionals.",
+  "demand_analysis": {
+    "total_fetched": 25,
+    "unique_postings": 24,
+    "recent_postings_7d": 8,
+    "recent_postings_30d": 24,
+    "employers_count": 22,
+    "top_employers": [
+      {
+        "company": "Eurofins GSC IT DC",
+        "count": 2
+      },
+      {
+        "company": "Smiths Detection",
+        "count": 2
+      },
+      {
+        "company": "7-Eleven Global Solution Center \u2013 India",
+        "count": 1
+      },
+      {
+        "company": "Aditi Tech Consulting Private Limited",
+        "count": 1
+      },
+      {
+        "company": "Danaher Corporation",
+        "count": 1
+      },
+      {
+        "company": "Epsilon",
+        "count": 1
+      },
+      {
+        "company": "Euromonitor",
+        "count": 1
+      },
+      {
+        "company": "Fam",
+        "count": 1
+      },
+      {
+        "company": "Gururo",
+        "count": 1
+      },
+      {
+        "company": "IBM",
+        "count": 1
+      }
+    ],
+    "employer_distribution": {
+      "Eurofins GSC IT DC": 2,
+      "Smiths Detection": 2,
+      "7-Eleven Global Solution Center \u2013 India": 1,
+      "Aditi Tech Consulting Private Limited": 1,
+      "Danaher Corporation": 1,
+      "Epsilon": 1,
+      "Euromonitor": 1,
+      "Fam": 1,
+      "Gururo": 1,
+      "IBM": 1,
+      "India\u2019s first online school": 1,
+      "Insight Global": 1,
+      "Kyndryl": 1,
+      "MiQ": 1,
+      "Noora Health": 1,
+      "Paytm": 1,
+      "Rockwell Automation": 1,
+      "Scripbox": 1,
+      "Target": 1,
+      "Time Hack Consulting": 1,
+      "Zimmer Biomet": 1,
+      "ascendion": 1
+    },
+    "posting_date_distribution": {
+      "2026-11-13": 1,
+      "2026-11-18": 2,
+      "2026-11-20": 3,
+      "2026-11-26": 1,
+      "2026-11-29": 1,
+      "2026-12-01": 1,
+      "2026-12-02": 1,
+      "2026-12-03": 3,
+      "2026-12-04": 2,
+      "2026-12-05": 2,
+      "2026-12-08": 1,
+      "2026-12-09": 2,
+      "2026-12-10": 2,
+      "2026-12-12": 2
+    }
+  },
+  "compensation_analysis": {
+    "currency": "INR",
+    "total_postings": 24,
+    "disclosed_count": 2,
+    "disclosure_rate": 8.33,
+    "annualized_sample_size": 1,
+    "observed_only_count": 2,
+    "predicted_only_count": 0,
+    "incomparable_period_count": 1,
+    "min_salary": 1100000.0,
+    "max_salary": 1800000.0,
+    "median_salary": 1450000.0,
+    "p25_salary": 1450000.0,
+    "p75_salary": 1450000.0,
+    "middle_50_range": "INR 1,450,000 - INR 1,450,000",
+    "period_breakdown": {
+      "unknown": 1,
+      "annual": 1
+    },
+    "sample_sufficient": false,
+    "notes": [
+      "Kept 1 posting(s) with unknown/incomparable salary periods separate.",
+      "Salary sample size is small (1 < 5); interpret percentiles as directional only."
+    ]
+  },
+  "top_technical_skills": [
+    {
+      "skill": "SQL",
+      "category": "technical",
+      "count": 3,
+      "percentage": 12.5,
+      "supporting_posting_ids": [
+        "5983734064",
+        "5996767200",
+        "6000805227"
+      ]
+    },
+    {
+      "skill": "Power BI",
+      "category": "technical",
+      "count": 2,
+      "percentage": 8.33,
+      "supporting_posting_ids": [
+        "5983734064",
+        "5996767200"
+      ]
+    },
+    {
+      "skill": "Data Modeling",
+      "category": "technical",
+      "count": 1,
+      "percentage": 4.17,
+      "supporting_posting_ids": [
+        "6000805227"
+      ]
+    },
+    {
+      "skill": "Databricks",
+      "category": "technical",
+      "count": 1,
+      "percentage": 4.17,
+      "supporting_posting_ids": [
+        "5972408749"
+      ]
+    },
+    {
+      "skill": "PySpark",
+      "category": "technical",
+      "count": 1,
+      "percentage": 4.17,
+      "supporting_posting_ids": [
+        "6000805227"
+      ]
+    },
+    {
+      "skill": "Python",
+      "category": "technical",
+      "count": 1,
+      "percentage": 4.17,
+      "supporting_posting_ids": [
+        "6000805227"
+      ]
+    }
+  ],
+  "top_soft_skills": [
+    {
+      "skill": "Agile",
+      "category": "soft",
+      "count": 1,
+      "percentage": 4.17,
+      "supporting_posting_ids": [
+        "5973111570"
+      ]
+    },
+    {
+      "skill": "Leadership",
+      "category": "soft",
+      "count": 1,
+      "percentage": 4.17,
+      "supporting_posting_ids": [
+        "5988869393"
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "finding": "SQL is the most requested technical skill in the market.",
+      "confidence": "MEDIUM",
+      "supporting_count": 3,
+      "supporting_posting_ids": [
+        "5983734064",
+        "5996767200",
+        "6000805227"
+      ],
+      "explanation": "SQL appears across multiple distinct job postings making it a core technical requirement."
+    },
+    {
+      "finding": "Power BI is a prominent visualization tool requested by employers.",
+      "confidence": "LOW",
+      "supporting_count": 2,
+      "supporting_posting_ids": [
+        "5983734064",
+        "5996767200"
+      ],
+      "explanation": "Power BI is cited as a key technical competency in the sampled postings."
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Data Analyst",
+    "recommended_salary_band": "INR 1,100,000 - INR 1,800,000",
+    "top_skills_to_emphasize": [
+      "SQL",
+      "Power BI",
+      "Data Modeling",
+      "Python",
+      "PySpark"
+    ],
+    "rationale": "Emphasizing core database querying with SQL and reporting proficiency using Power BI aligns directly with the documented technical skill demands in Bangalore postings."
+  },
+  "hiring_outlook": {
+    "classification": "Competitive",
+    "explanation": "A diverse employer base of 22 companies hiring across 24 unique positions creates a dynamic environment for candidates.",
+    "evidence_summary": "24 unique postings across 22 employers; salary disclosure rate 8.3%.",
+    "caveat": "Job-posting counts are a market signal only and do not directly measure available candidate supply."
+  },
+  "run_notes": {
+    "questions_asked": [],
+    "answers_received": {},
+    "postings_fetched": 25,
+    "unique_postings": 24,
+    "search_retries": 0,
+    "assumptions": [],
+    "data_limitations": [
+      "Job-posting counts reflect active employer demand on Adzuna and do not directly measure candidate supply.",
+      "Observed salary sample size (1) is below the configured threshold (5)."
+    ],
+    "api_errors": []
+  },
+  "data_source": "Adzuna Jobs API"
+}

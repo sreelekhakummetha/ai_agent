@@ -1,0 +1,39 @@
+# Environment & Secrets
+.env
+.env.local
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Generated runtime outputs (keep folder structure via .gitkeep)
+outputs/briefs/*.json
+outputs/briefs/*.md
+outputs/charts/*.html
+outputs/charts/*.png
+
+# Confidential assessment files
+*assessment*.pdf
+*Joveo*.pdf
